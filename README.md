@@ -22,13 +22,3 @@ cat "$MAKEFUN_OUTPUT_DIR/entry.txt"
 `main.py` writes the entry line to `/output/entry.txt` by default
 (override with `MAKEFUN_OUTPUT_DIR`). Python 3 standard library only,
 no dependencies.
-
-
-
-
-
-
-
-
-
-
